@@ -11,6 +11,14 @@ Market Analytics project, covering 2019–2025.
 | User Requirements and Analysis Document | [View document](Group3%20D41%20Project%20Documentation.pdf) | Submitted |
 | Design Document | [View document](D_4_2_Project%20Documentation_Design_Group%203%20.pdf) | Submitted |
 
+## Final application release
+
+- [Final PBIX and report guide](../powerbi/README.md)
+- [Database access and deployment prerequisites](D4_3_database_access.md)
+- [Final calculation and functional validation record](../evidence/final_validation/README.md)
+
+The final delivery tracker records pending reader access and submission checks. Previously submitted documents remain unchanged.
+
 ## Status Definitions
 
 - Draft: The document is being prepared or reviewed.

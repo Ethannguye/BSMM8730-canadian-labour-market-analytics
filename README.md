@@ -9,18 +9,18 @@ University of Windsor | Fall 2026 | Group 3
 
 | To do this | Open |
 |---|---|
-| Run the native Power BI report | [Download the updated seven-page PBIX](powerbi/Group3_PowerBI_Updated.pbix), uploaded November 25, 2026, and open it in Power BI Desktop on Windows. [Report pages and opening instructions](powerbi/README.md). A verified browser report link is still pending; [track hosted access here](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3). |
+| Run the native Power BI report | [Download the updated seven-page PBIX](powerbi/Group3_PowerBI_Updated.pbix), updated November 29, 2026, and open it in Power BI Desktop on Windows. [Report pages and opening instructions](powerbi/README.md). The owner has edited the hosted report; verified grader access is still pending; [track hosted access here](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3). |
 | Review project management and responsibilities | [D.4.3 task tracker on GitHub Issues](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3) |
 | Connect to MySQL or recreate the database | [Connection, load order and validation instructions](docs/D4_3_database_access.md) |
 | Inspect source code and datasets | [Python](scripts/) · [SQL schema and checks](sql/) · [raw sources and provenance](data/raw/README.md) · [full prepared CSVs](data/prepared/full/) |
 | View dashboard screenshots | [Executive Overview](docs/01_Executive_Overview.png) · [Industry Size & Recovery](docs/02_Industry_Size_Recovery.png) |
 | Check application evidence | [Power BI pages and screenshots](powerbi/README.md) · [SQL and article validation](evidence/article_links/) |
 
-**Try it:** Start with **Executive Overview.**, the saved opening page. Select a reference month, province and industry, then open **Industry Size & Recovery** to compare the five largest industries and their recovery relative to February 2020. The original trend, matrix and drill-through pages remain available. Employment levels are expressed in thousands of employed persons.
+**Try it:** Start with **Executive Overview.**, the recommended starting page. Select a reference month, province and industry, then open **Industry Size & Recovery** to compare the five largest industries and their recovery relative to February 2020. The original trend, matrix and drill-through pages remain available. Employment levels are expressed in thousands of employed persons.
 
 ## Dashboard previews
 
-These screenshots were captured from the team's Power BI report on November 25, 2026. Both use **December 2025**, **all provinces** and **all industries included in the analysis**. They are static previews; use the PBIX for interactive filtering.
+These historical preview screenshots were captured on November 25, 2026; the native PBIX was updated on November 29. Both use **December 2025**, **all provinces** and **all industries included in the analysis**. They are static previews; use the PBIX for interactive filtering.
 
 ### Executive Overview
 
@@ -154,11 +154,15 @@ calculated by summing estimates across different months.
 | [powerbi](powerbi/) | Power BI report files and DAX documentation |
 | [evidence](evidence/) | Screenshots, validation results, and demonstration evidence |
 
-## Current repository status — November 25, 2026
+## Current repository status — November 29, 2026
 
-The repository contains the full prepared dataset, article records, MySQL schema, SQL validation evidence and an updated native Power BI report with seven pages. The November 25 upload adds **Executive Overview.** and **Industry Size & Recovery**; the two presentation screenshots above are also stored in the repository. The documented local load contains 17,640 fact rows, including nine missing employment values. The SQL reporting view uses 17 non-overlapping industries and contains 14,280 rows.
+The final seven-page Power BI design was completed in Power BI Service and the updated PBIX was uploaded in [commit 3609ea4](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/commit/3609ea423a1f259ee24e5e359daf9ad129c521bd). The full prepared dataset, article records, MySQL schema, source and prior evidence remain available. The independent CSV reconciliation matches the team's dashboard screenshots: 17,640 records, 84 months, 9 missing values, zero duplicate keys and 99.95% employment measurement completeness. The non-overlapping reporting view contains 14,280 records across 17 industries.
 
-The [final task tracker](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3) records outstanding access checks and final submission work. Verified browser access and the final Deployment Document, User Guide and Final Report remain part of the final handover. The proposal-era feature list above is a design target, not a completion checklist. Previously submitted requirements and design documents remain available in [docs/](docs/).
+- [Final validation record and limitations](evidence/final_validation/README.md)
+- [Read-only reconciliation SQL](sql/04_final_reconciliation.sql)
+- [Final delivery tracker](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3)
+
+Hosted owner access was demonstrated; non-owner/grader access, independent reopening of the downloaded PBIX, fresh MySQL execution, and the rolling-average start-of-series policy remain to be verified. The earlier proposal-era feature list is a design target, not a completion checklist. Previously submitted requirements and design documents remain unchanged.
 
 ## Team Collaboration and Version Control
 
