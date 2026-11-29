@@ -67,7 +67,7 @@ recorded to support reproducibility.
 
 | To do this | Open |
 |---|---|
-| Run the native Power BI report | [Download the updated seven-page PBIX](powerbi/Group3_PowerBI_Updated.pbix), updated November 29, 2026, and open it in Power BI Desktop on Windows. [Report pages and opening instructions](powerbi/README.md). The owner has edited the hosted report; verified grader access is still pending; [track hosted access here](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3). |
+| Run the native Power BI report | [Download the updated seven-page PBIX](powerbi/Group3_PowerBI_Updated.pbix), updated November 29, 2026, and open it in Power BI Desktop on Windows. [Report pages and opening instructions](powerbi/README.md). The team confirms the submitted PBIX works and instructor access to Power BI Service is available; [delivery tracker](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3). |
 | Review project management and responsibilities | [D.4.3 task tracker on GitHub Issues](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3) |
 | Connect to MySQL or recreate the database | [Connection, load order and validation instructions](docs/D4_3_database_access.md) |
 | Inspect source code and datasets | [Python](scripts/) · [SQL schema and checks](sql/) · [raw sources and provenance](data/raw/README.md) · [full prepared CSVs](data/prepared/full/) |
@@ -180,7 +180,7 @@ The final seven-page Power BI design was completed in Power BI Service and the u
 - [Read-only reconciliation SQL](sql/04_final_reconciliation.sql)
 - [Final delivery tracker](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3)
 
-Hosted owner access was demonstrated; non-owner/grader access, independent reopening of the downloaded PBIX, fresh MySQL execution, and the rolling-average start-of-series policy remain to be verified. The earlier proposal-era feature list is a design target, not a completion checklist. Previously submitted requirements and design documents remain unchanged.
+The team confirms that the submitted PBIX works and the instructor can access the hosted Power BI report (29 November 2026). Fresh MySQL execution and the rolling-average start-of-series policy remain separate verification items. D4.1 and D4.2 have been submitted and graded and remain the requirements and design baseline; they are not revised for this handover. Implementation limitations are documented in D4.3.
 
 ## Team Collaboration and Version Control
 

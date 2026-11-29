@@ -67,10 +67,10 @@ The five industries are ranked by employment, not recovery. Retail remains 2.6% 
 | Industry Size & Recovery February 2020 | Same five industries in both charts; each recovery 100%, gray bars | Observed pass |
 | Data Validation | Annual rows, 12 months/year, nine missing records, zero duplicates | Observed pass |
 | Power BI Service | Owner opened and edited report on macOS | Observed pass |
-| Non-owner / grader access | Not demonstrated | Pending |
-| Downloaded PBIX opening and refresh | Binary upload confirmed only; no independent reopen | Pending |
+| Instructor access | Confirmed by the team on 29 November 2026 | Team-confirmed pass |
+| Submitted PBIX operation | Confirmed by the team on 29 November 2026; refresh not independently retested | Team-confirmed pass (operation) |
 | Fresh MySQL execution | Historical local results documented; no fresh connection in this audit | Pending |
 
 ## Reproduction
 
-Run the existing [SQL checks](../../sql/02_validation.sql) on the populated MySQL database; follow the [database guide](../../docs/D4_3_database_access.md) for a fresh instance. Use [the reconciliation query](../../sql/04_final_reconciliation.sql) for selected-month and baseline checks. Record actual output, not just expected values. The PBIX can be downloaded from [powerbi/](../../powerbi/). Confirm all slicers, early rolling-average behavior, and non-owner report access before final submission. The online URL and credentials should be shared with the instructor through authorized channels rather than posted publicly.
+Run the existing [SQL checks](../../sql/02_validation.sql) on the populated MySQL database; follow the [database guide](../../docs/D4_3_database_access.md) for a fresh instance. Use [the reconciliation query](../../sql/04_final_reconciliation.sql) for selected-month and baseline checks. Record actual output, not just expected values. The PBIX can be downloaded from [powerbi/](../../powerbi/). Confirm all slicers and early rolling-average behavior after any new build; recheck reader access after replacement. The team's confirmation of instructor access and PBIX operation is recorded above and does not imply an independent fresh refresh or database rebuild. The online URL and credentials should be shared with the instructor through authorized channels rather than posted publicly.

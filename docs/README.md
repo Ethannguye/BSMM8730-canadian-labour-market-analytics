@@ -17,7 +17,7 @@ Market Analytics project, covering 2019–2025.
 - [Database access and deployment prerequisites](D4_3_database_access.md)
 - [Final calculation and functional validation record](../evidence/final_validation/README.md)
 
-The final delivery tracker records pending reader access and submission checks. Previously submitted documents remain unchanged.
+The team confirms instructor access to Power BI Service and operation of the submitted PBIX (29 November 2026). D4.1 and D4.2 have been submitted and graded; they remain the requirements and design baseline and are not modified. The delivery tracker records the remaining handover checks.
 
 ## Status Definitions
 

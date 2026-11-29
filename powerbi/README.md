@@ -10,7 +10,7 @@ The current application file is [Group3_PowerBI_Updated.pbix](Group3_PowerBI_Upd
 4. Open **Industry Size & Recovery** for the five largest industries, or use the other pages for detailed analysis.
 5. To reconnect, refresh or rebuild the underlying MySQL database, follow the [database access and load instructions](../docs/D4_3_database_access.md).
 
-The owner has uploaded and edited the report in Power BI Service on macOS. Non-owner/grader access remains unverified. See the [D.4.3 task tracker](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3) for the access status.
+The team uploaded and edited the report in Power BI Service on macOS and confirms that the submitted PBIX works and the instructor can access the hosted report (29 November 2026). See the [D.4.3 task tracker](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3) for the access status.
 
 ## Report pages
 
@@ -26,7 +26,7 @@ The owner has uploaded and edited the report in Power BI Service on macOS. Non-o
 
 ## Final validation
 
-See the [29 November validation record](../evidence/final_validation/README.md) and [reconciliation SQL](../sql/04_final_reconciliation.sql). Reopen the latest PBIX and test access before submission.
+See the [29 November validation record](../evidence/final_validation/README.md) and [reconciliation SQL](../sql/04_final_reconciliation.sql). Retest the report and reader access after any future replacement or refresh.
 
 ## Completed dashboard pages
 
