@@ -13,28 +13,46 @@ University of Windsor | Fall 2026 | Group 3
 | Review project management and responsibilities | [D.4.3 task tracker on GitHub Issues](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3) |
 | Connect to MySQL or recreate the database | [Connection, load order and validation instructions](docs/D4_3_database_access.md) |
 | Inspect source code and datasets | [Python](scripts/) · [SQL schema and checks](sql/) · [raw sources and provenance](data/raw/README.md) · [full prepared CSVs](data/prepared/full/) |
-| View dashboard screenshots | [Executive Overview](docs/01_Executive_Overview.png) · [Industry Size & Recovery](docs/02_Industry_Size_Recovery.png) |
+| View final dashboard screenshots | [All seven completed dashboard pages](evidence/powerbi_final/README.md) |
 | Check application evidence | [Power BI pages and screenshots](powerbi/README.md) · [SQL and article validation](evidence/article_links/) |
 
 **Try it:** Start with **Executive Overview.**, the recommended starting page. Select a reference month, province and industry, then open **Industry Size & Recovery** to compare the five largest industries and their recovery relative to February 2020. The original trend, matrix and drill-through pages remain available. Employment levels are expressed in thousands of employed persons.
 
-## Dashboard previews
+## Final dashboard previews
 
-These historical preview screenshots were captured on November 25, 2026; the native PBIX was updated on November 29. Both use **December 2025**, **all provinces** and **all industries included in the analysis**. They are static previews; use the PBIX for interactive filtering.
+Seven completed dashboard pages captured during the November 28–29, 2026 team session. These are static screenshots of the completed designs, not independent execution of the downloaded PBIX. Individual pages may show different filter selections.
 
-### Executive Overview
+### Executive Overview — December 2025
 
-Four KPI cards show selected-month employment, year-over-year change, month-over-month change and recovery relative to February 2020. The line chart shows the 2019–2025 monthly trend and 12-month rolling average, while the province chart compares employment in the selected month.
+![Executive Overview — December 2025](evidence/powerbi_final/09_Executive_Overview_Final_Dashboard.png)
 
-![Executive Overview: December 2025 employment KPIs, historical trend and provincial comparison](docs/01_Executive_Overview.png)
+### Labour Market Overview — monthly employment and YoY trends
 
-### Industry Size & Recovery
+![Labour Market Overview — monthly employment and YoY trends](evidence/powerbi_final/08_Labour_Market_Overview_Final_Dashboard.png)
 
-The left chart ranks the five largest industries by selected-month employment. The right chart shows recovery for those same five industries, with **February 2020 = 100%**. The industry selection is based on employment size, not the recovery ranking.
+### Industry Deep Dive — manufacturing
 
-![Industry Size and Recovery: employment and recovery of the five largest industries in December 2025](docs/02_Industry_Size_Recovery.png)
+![Industry Deep Dive — manufacturing](evidence/powerbi_final/07_Industry_Deep_Dive_Final_Dashboard.png)
 
-*Source: Statistics Canada, Labour Force Survey; calculations and Power BI report by Group 3. Employment values are in thousands of persons. A recovery index of 110.1% means employment is approximately 10.1% above the February 2020 baseline.*
+### Province Industry Matrix — employment and YoY comparison
+
+![Province Industry Matrix — employment and YoY comparison](evidence/powerbi_final/03_Employment_Matrix_KPI_Cards.png)
+
+### Employment Recovery — Ontario manufacturing
+
+![Employment Recovery — Ontario manufacturing](evidence/powerbi_final/06_Employment_Recovery_Final_Dashboard.png)
+
+### Industry Size & Recovery — December 2025
+
+![Industry Size & Recovery — December 2025](evidence/powerbi_final/10_Industry_Size_Recovery_Final_Dashboard.png)
+
+### Data Quality & Validation — 17,640 records and 99.95% completeness
+
+![Data Quality & Validation — 17,640 records and 99.95% completeness](evidence/powerbi_final/11_Data_Validation_Final_Dashboard.png)
+
+*Source: Statistics Canada Labour Force Survey; calculations and visuals by Group 3. Employment values are in thousands of persons.*
+
+[Final validation record](evidence/final_validation/README.md) · [Screenshot gallery](evidence/powerbi_final/README.md)
 
 ## Team Members
 

@@ -36,30 +36,6 @@ Screenshots supplied by the team during the November 28–29, 2026 report develo
 
 ![Data Quality & Validation — 17,640 records and 99.95% completeness](11_Data_Validation_Final_Dashboard.png)
 
-## Functional testing and development evidence
-
-### Matrix and monthly trend
-
-![Matrix and monthly trend](01_Employment_Matrix_YoY_Trend.png)
-
-### Monthly trend and rolling average
-
-![Monthly trend and rolling average](02_Employment_Trend_Rolling_Average.png)
-
-### Drill-through selection
-
-![Drill-through selection](04_Drill_Through_Ontario_Manufacturing.png)
-
-### Recovery drill-through destination
-
-![Recovery drill-through destination](05_Drill_Through_Employment_Recovery.png)
-
-### Executive Overview — February 2020 baseline test
-
-![Executive Overview — February 2020 baseline test](09B_Executive_Overview_Baseline_Test.png)
-
-### Industry recovery — February 2020 baseline test
-
-![Industry recovery — February 2020 baseline test](10B_Industry_Size_Recovery_Baseline_Test.png)
+Only the seven completed page designs are displayed above. Earlier development captures and baseline-test screenshots remain in this folder for traceability, but are not included in the presentation gallery. See the [final validation record](../final_validation/README.md) for test results and outstanding checks.
 
 Source: Statistics Canada Labour Force Survey; calculations and visuals by Group 3.

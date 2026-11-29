@@ -1,12 +1,12 @@
 # Power BI report
 
-The current application file is [Group3_PowerBI_Updated.pbix](Group3_PowerBI_Updated.pbix), updated on **November 29, 2026**. It contains **seven report pages**, including the two presentation pages shown below. The recommended starting page is **Executive Overview.** (including the final period in the tab name).
+The current application file is [Group3_PowerBI_Updated.pbix](Group3_PowerBI_Updated.pbix), updated on **November 29, 2026**. It contains **seven report pages**, shown in the final screenshot gallery below. The recommended starting page is **Executive Overview.** (including the final period in the tab name).
 
 ## Open the report
 
 1. Download the PBIX file using the link above. GitHub stores the file; it does not run the interactive report in its file preview.
 2. Open the downloaded file in Power BI Desktop on Windows.
-3. Start with **Executive Overview.**. For the screenshots below, select **YearMonth = 2025-12**, **ProvinceName = All** and **IndustryLabel = All**.
+3. Start with **Executive Overview.**. For the national overview, select **Reference Month = 2025-12**, **Province = All** and **Industry = All**. Other pages may use the Ontario/manufacturing example.
 4. Open **Industry Size & Recovery** for the five largest industries, or use the other pages for detailed analysis.
 5. To reconnect, refresh or rebuild the underlying MySQL database, follow the [database access and load instructions](../docs/D4_3_database_access.md).
 
@@ -26,23 +26,39 @@ The owner has uploaded and edited the report in Power BI Service on macOS. Non-o
 
 ## Final validation
 
-See the [29 November validation record](../evidence/final_validation/README.md) and [reconciliation SQL](../sql/04_final_reconciliation.sql). The 25 November PNGs below are historical previews, not screenshots of the final updated file. Reopen the latest PBIX and test access before submission.
+See the [29 November validation record](../evidence/final_validation/README.md) and [reconciliation SQL](../sql/04_final_reconciliation.sql). Reopen the latest PBIX and test access before submission.
 
-## Historical presentation screenshots
+## Completed dashboard pages
 
-The two PNG files are the original screenshots supplied from the team's Power BI session on November 25, 2026. Both show December 2025 with all provinces and all industries included in the analysis.
+### Executive Overview — December 2025
 
-### Executive Overview
+![Executive Overview — December 2025](../evidence/powerbi_final/09_Executive_Overview_Final_Dashboard.png)
 
-[Download the PNG](../docs/01_Executive_Overview.png)
+### Labour Market Overview — monthly employment and YoY trends
 
-![Executive Overview dashboard](../docs/01_Executive_Overview.png)
+![Labour Market Overview — monthly employment and YoY trends](../evidence/powerbi_final/08_Labour_Market_Overview_Final_Dashboard.png)
 
-### Industry Size & Recovery
+### Industry Deep Dive — manufacturing
 
-[Download the PNG](../docs/02_Industry_Size_Recovery.png)
+![Industry Deep Dive — manufacturing](../evidence/powerbi_final/07_Industry_Deep_Dive_Final_Dashboard.png)
 
-![Industry Size and Recovery dashboard](../docs/02_Industry_Size_Recovery.png)
+### Province Industry Matrix — employment and YoY comparison
+
+![Province Industry Matrix — employment and YoY comparison](../evidence/powerbi_final/03_Employment_Matrix_KPI_Cards.png)
+
+### Employment Recovery — Ontario manufacturing
+
+![Employment Recovery — Ontario manufacturing](../evidence/powerbi_final/06_Employment_Recovery_Final_Dashboard.png)
+
+### Industry Size & Recovery — December 2025
+
+![Industry Size & Recovery — December 2025](../evidence/powerbi_final/10_Industry_Size_Recovery_Final_Dashboard.png)
+
+### Data Quality & Validation — 17,640 records and 99.95% completeness
+
+![Data Quality & Validation — 17,640 records and 99.95% completeness](../evidence/powerbi_final/11_Data_Validation_Final_Dashboard.png)
+
+[Full final screenshot gallery](../evidence/powerbi_final/README.md).
 
 ## Reading the figures
 
@@ -52,19 +68,6 @@ The two PNG files are the original screenshots supplied from the team's Power BI
 - The five industries are selected by **employment size**. Their recovery chart describes those same industries; it does not identify the five highest recovery indices across all industries.
 - The historical overview line covers 2019–2025, while the cards and province bars describe the selected month.
 - Source: **Statistics Canada, Labour Force Survey**; calculations and report visuals by Group 3. Dataset sources are linked in the [project README](../README.md#source-links).
-
-## Earlier development screenshots
-
-These earlier screenshots are retained as development evidence. Use the two presentation screenshots above for the latest overview pages.
-
-<img width="1088" height="582" alt="image" src="https://github.com/user-attachments/assets/32f03cf1-7642-473f-93bc-facfbf0321ba" />
-
-
-<img width="1517" height="623" alt="image" src="https://github.com/user-attachments/assets/6b8c8fb3-4087-4e0a-ab5d-0460aff7a547" />
-
-
-
-<img width="1092" height="506" alt="image" src="https://github.com/user-attachments/assets/326d14e8-5ad1-4353-b715-ba0fe74b399e" />
 
 ## Earlier report archive
 
