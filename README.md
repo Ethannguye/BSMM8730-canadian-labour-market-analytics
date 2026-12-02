@@ -22,9 +22,12 @@ The central research question is:
 > Which industries are growing in which Canadian provinces,
 > and where has employment strengthened or recovered over time?
 
-The project will combine public employment data, metadata,
-and labour-market commentary to develop an interactive
-Power BI report supported by a MySQL database.
+The completed project combines public employment data, JSON metadata,
+and scraped labour-market commentary. Python prepares and validates the
+datasets. The prepared employment and dimension CSVs are loaded into
+MySQL and independently imported into Power BI; the delivered report does
+not use a live MySQL connection. The seven-page report is available as a
+native PBIX and through the team's Power BI Service deployment.
 
 The report is intended for students, job seekers, career advisors,
 employers, researchers, educational institutions, and other readers
@@ -46,7 +49,7 @@ of current job vacancies or an individual's employment prospects.
 Territories, city-level analysis, individual job advertisements,
 salary analysis, and employment forecasting are outside the scope.
 
-## Planned Data Sources
+## Data Sources
 
 | Format | Source | Purpose |
 |---|---|---|
@@ -54,20 +57,24 @@ salary analysis, and employment forecasting are outside the scope.
 | JSON — semi-structured | Statistics Canada Web Data Service, product 14100355 | Geography and industry metadata |
 | Text — unstructured | Selected Labour Force Survey releases from The Daily | Narrative context for employment trends |
 
-The full CSV will be filtered to the study period, ten provinces,
-employment estimates, and seasonally adjusted series.
+The full CSV is filtered to the study period, ten provinces, employment
+estimates, and seasonally adjusted series. All 21 source industry labels
+are retained in the fact table; the analytical view selects 17
+non-overlapping industries.
 
-Article publication dates will be stored separately from the
-reference months discussed in the articles.
-
-Source URLs, retrieval dates, and preparation steps will be
-recorded to support reproducibility.
+Article publication dates are stored separately from their reference
+months. Source URLs, retrieval dates, and preparation steps are retained
+with the raw sources and prepared outputs.
 
 ## Start here — for graders
 
 | To do this | Open |
 |---|---|
 | Run the native Power BI report | [Download the updated seven-page PBIX](powerbi/Group3_PowerBI_Updated.pbix), updated November 29, 2026, and open it in Power BI Desktop on Windows. [Report pages and opening instructions](powerbi/README.md). The team confirms the submitted PBIX works and instructor access to Power BI Service is available; [delivery tracker](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3). |
+| Read D.4.3 — Project Full Application | [Final application PDF](docs/D4_3_Project_Full_Application_Group3.pdf) |
+| Read D.4.4 — Deployment Document | [Deployment PDF](docs/D4_4_Deployment_Document_Group3.pdf) |
+| Read D.4.5 — User Guide | [User guide PDF](docs/D4_5_User_Guide_Group3.pdf) |
+| Read D.5 — Final Report | [Final report PDF](docs/D5_Final_Report_Group3.pdf) |
 | Review project management and responsibilities | [D.4.3 task tracker on GitHub Issues](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3) |
 | Connect to MySQL or recreate the database | [Connection, load order and validation instructions](docs/D4_3_database_access.md) |
 | Inspect source code and datasets | [Python](scripts/) · [SQL schema and checks](sql/) · [raw sources and provenance](data/raw/README.md) · [full prepared CSVs](data/prepared/full/) |
@@ -117,49 +124,55 @@ Seven completed dashboard pages captured during the November 28–29, 2026 team 
 - [Statistics Canada employment table](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410035501)
 - [Statistics Canada Web Data Service guide](https://www.statcan.gc.ca/en/developers/wds/user-guide)
 
-The URLs of individual articles will be recorded when selected
-for scraping.
+The three selected articles' URLs, original HTML, extracted text and
+scrape records are retained under [data/raw/articles](data/raw/articles/).
 
-## Planned Workflow
+## Implemented Workflow
 
-1. Acquire the employment CSV and JSON metadata.
-2. Scrape selected Labour Force Survey article text.
-3. Clean and transform the inputs using Python and Power Query.
-4. Map geography and industry labels and review article tags.
-5. Create and populate the final MySQL schema.
-6. Validate values, relationships, missing data, and duplicate records.
-7. Import validated tables into Power BI.
-8. Develop DAX measures and interactive report pages.
-9. Document findings, limitations, and testing evidence.
+1. Acquire the Statistics Canada employment CSV ZIP and JSON metadata.
+2. Scrape three selected Labour Force Survey releases and retain source evidence.
+3. Parse, clean and validate the inputs with Python; preserve missing measurements.
+4. Generate employment and dimension CSVs, flattened metadata, and reviewed article tags.
+5. Load the employment tables and separate article context model into MySQL.
+6. Validate the monthly grain, foreign keys, missing values and 17-industry analytical view.
+7. Independently import the same prepared employment and dimension CSVs into Power BI.
+8. Use Power Query, the dimensional model and DAX to support the seven-page report.
+9. Deliver the native PBIX, Power BI Service report, documentation and validation evidence.
 
-Article records will be stored separately from employment facts
-so that multiple articles cannot duplicate employment totals.
+JSON-derived metadata remains in a provenance CSV rather than a separate
+MySQL table. Article records and their contextual links are stored separately
+from employment facts so that narrative joins do not inflate employment totals.
+The delivered report uses a fixed data snapshot with no scheduled refresh.
 
 ## Tools and Their Roles
 
-| Tool | Planned role |
+| Tool | Implemented role |
 |---|---|
-| Python | Data acquisition, JSON parsing, web scraping, and database loading |
-| Power Query in Excel | Data cleaning and transformation |
-| MySQL | Storage of prepared tables and enforcement of relationships |
-| Power BI Desktop and DAX | Analytical calculations and interactive reporting |
-| GitHub | Version control, collaboration, and development evidence |
+| Python | Acquisition, JSON parsing, web scraping, preparation, validation and SQL seed generation |
+| MySQL | Relational storage, keys and constraints, analytical view and contextual queries |
+| Power Query and DAX | CSV import and transformation, analytical calculations in Power BI |
+| Power BI | Native seven-page report and browser access through Power BI Service |
+| GitHub | Project portal, version control, task tracking and delivery evidence |
 
-## Planned Analytical Features
+## Delivered Analytical Features
 
 - Employment levels for a selected reference month.
-- Absolute and percentage month-over-month changes.
-- Absolute and percentage year-over-year changes.
-- A trailing 12-month employment average.
-- Recovery measures relative to February 2020.
-- An industry-by-province comparison matrix.
-- Monthly trend charts and industry drill-through.
-- A toggle between employment levels and year-over-year growth.
-- Relevant article excerpts and source links.
+- Percentage month-over-month and year-over-year changes.
+- Monthly employment trends and a trailing 12-month average.
+- Recovery comparisons relative to February 2020.
+- Province–industry matrix and recovery drill-through.
+- Comparison of the five largest industries by employment size and their recovery.
+- Data-quality and record-coverage reporting.
 
-Missing or suppressed estimates will remain unavailable rather
-than being replaced with zero. Employment levels will not be
-calculated by summing estimates across different months.
+The [application document](docs/D4_3_Project_Full_Application_Group3.pdf)
+records implemented and partially met requirements. An interactive article
+viewer, a bookmark-based measure toggle, and automatic sustained-recovery
+classification remain future enhancements. Initial rolling-average windows
+still require a consistent display policy.
+
+Missing or suppressed estimates remain unavailable rather than being replaced
+with zero. Employment levels are compared for individual months, not summed
+across months to represent a count of distinct employed persons.
 
 ## Repository Structure
 
@@ -172,7 +185,12 @@ calculated by summing estimates across different months.
 | [powerbi](powerbi/) | Power BI report files and DAX documentation |
 | [evidence](evidence/) | Screenshots, validation results, and demonstration evidence |
 
-## Current repository status — November 29, 2026
+## Current repository status — December 2, 2026
+
+The four final PDF documents (D.4.3, D.4.4, D.4.5 and D.5) were added on
+December 2, 2026. See the [document register](docs/README.md) for direct links.
+This repository update does not change the application or establish a new
+Brightspace submission.
 
 The final seven-page Power BI design was completed in Power BI Service and the updated PBIX was uploaded in [commit 3609ea4](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/commit/3609ea423a1f259ee24e5e359daf9ad129c521bd). The full prepared dataset, article records, MySQL schema, source and prior evidence remain available. The independent CSV reconciliation matches the team's dashboard screenshots: 17,640 records, 84 months, 9 missing values, zero duplicate keys and 99.95% employment measurement completeness. The non-overlapping reporting view contains 14,280 records across 17 industries.
 
@@ -180,7 +198,7 @@ The final seven-page Power BI design was completed in Power BI Service and the u
 - [Read-only reconciliation SQL](sql/04_final_reconciliation.sql)
 - [Final delivery tracker](https://github.com/Ethannguye/BSMM8730-canadian-labour-market-analytics/issues/3)
 
-The team confirms that the submitted PBIX works and the instructor can access the hosted Power BI report (29 November 2026). Fresh MySQL execution and the rolling-average start-of-series policy remain separate verification items. D4.1 and D4.2 have been submitted and graded and remain the requirements and design baseline; they are not revised for this handover. Implementation limitations are documented in D4.3.
+The team confirms that the submitted PBIX works and the instructor can access the hosted Power BI report (29 November 2026). Fresh MySQL execution and the rolling-average start-of-series policy remain separate verification items. D4.1 and D4.2 have been submitted and graded and remain the requirements and design baseline; they are not revised for this handover. Implementation limitations are documented in [D4.3](docs/D4_3_Project_Full_Application_Group3.pdf).
 
 ## Team Collaboration and Version Control
 
